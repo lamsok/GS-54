@@ -1,0 +1,19 @@
+{
+  "name": "Giặt sấy 54",
+  "short_name": "Giặt 54",
+  "description": "Giặt sấy 54",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaeb",
+  "theme_color": "#ffcd00",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
